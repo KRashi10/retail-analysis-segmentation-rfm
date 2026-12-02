@@ -154,7 +154,7 @@ jupyter notebook
 
 ---
 
-## 🛠️ Technologies Used
+## 🧰 Technologies Used
 
 * **Language**: Python 3.x
 * **Libraries**: `pandas`, `numpy`, `matplotlib`, `seaborn`, `openpyxl`
