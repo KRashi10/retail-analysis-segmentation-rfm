@@ -53,7 +53,7 @@ E-commerce businesses generate vast transaction logs, but raw records rarely sho
 
 ## 🎯 Customer Segments & Strategic Playbook
 
-![Customer Count and Revenue Share by Segment](CustomerCountRevenueSegmentation.png)
+![Customer Count and Revenue Share by Segment](customer_count_revenue_segmentation.png)
 
 | Segment | % Customers | % Revenue | Average Recency | Recommended Marketing Strategy |
 | :--- | :---: | :---: | :---: | :--- |
