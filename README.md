@@ -53,7 +53,7 @@ E-commerce businesses generate vast transaction logs, but raw records rarely sho
 
 ## 🎯 Customer Segments & Strategic Playbook
 
-![Customer Count and Revenue Share by Segment](CustCntandRevBySeg.png)
+![Customer Count and Revenue Share by Segment](CustomerCountRevenueSegment.png)
 
 | Segment | % Customers | % Revenue | Average Recency | Recommended Marketing Strategy |
 | :--- | :---: | :---: | :---: | :--- |
@@ -73,3 +73,89 @@ E-commerce businesses generate vast transaction logs, but raw records rarely sho
 ├── CustCntandRevBySeg.png                                 <- Segment distribution chart
 ├── Retail_Data_Analysis_and_Customer_Segmentation.ipynb   <- Complete Colab notebook
 └── data/                                                  <- (Optional) Sample datasets / exports
+```
+
+---
+
+## 🚀 How to Run
+
+### Option 1: Google Colab (Recommended)
+
+1. Click the Retail_Data_Analysis_and_Customer_Segmentation.ipynb file in this repository.
+   
+2. Click the Open in Colab badge at the top of the notebook (or download and upload the .ipynb file to Google Colab).
+
+3. Run all cells sequentially via Runtime > Run all. (Download the dataset from the link given in Dataset section, you will have to upload it when you run the first cell)
+
+### Option 2: Run Locally
+
+Run the following commands in your terminal (Command Prompt `cmd` or PowerShell on Windows, or Terminal on Mac/Linux)
+
+1. **Download the project from GitHub to your computer**:
+
+```
+git clone [suspicious link removed]
+
+```
+
+2. **Move inside the newly downloaded project folder**:
+
+```
+cd retail-customer-segmentation-rfm
+
+```
+
+3. **Create an isolated virtual environment** (so project packages don't mess up your computer's global Python):
+
+```
+python -m venv venv
+
+```
+
+4. **Activate the virtual environment**:
+  * On **Windows (** **cmd** **)**:
+
+```
+venv\Scripts\activate
+
+```
+
+* On **Windows (PowerShell)**:
+
+```
+.\venv\Scripts\Activate.ps1
+
+```
+
+* On **Mac / Linux**:
+
+```
+source venv/bin/activate
+
+```
+
+*(Once activated, you will see* *(venv)* *appear at the beginning of your terminal prompt line).*
+
+5. **Install the required libraries** (`pandas`, `matplotlib`, `seaborn`, etc.) using your `requirements.txt`:
+
+```
+pip install -r requirements.txt
+
+```
+
+6. **Launch Jupyter Notebook**:
+
+```
+jupyter notebook
+
+```
+
+*(This automatically opens a tab in your web browser where you can open and run your* *.ipynb* *file locally).*
+
+---
+
+## 🛠️ Technologies Used
+
+* **Language**: Python 3.x
+* **Libraries**: `pandas`, `numpy`, `matplotlib`, `seaborn`, `openpyxl`
+* **Techniques**: Exploratory Data Analysis (EDA), Time-Series Decomposition, Feature Engineering, RFM Behavioral Segmentation
