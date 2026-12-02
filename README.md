@@ -2,7 +2,7 @@
 
 An end-to-end exploratory data analysis (EDA) and behavioral customer segmentation project analyzing over 500,000 e-commerce transactions from a UK-based online retail business. This project explores sales anomalies, temporal seasonality, and product performance, and implements the **RFM (Recency, Frequency, Monetary)** framework to turn messy transactional data into actionable marketing strategies.
 
-> **Project Reference:** Solution for the [roadmap.sh Data Analyst Project Roadmap](https://roadmap.sh/projects/ecommerce-data-analysis)
+> **Project Reference:** Solution for the [roadmap.sh E-commerce Data Analysis Project](https://roadmap.sh/projects/ecommerce-data-analysis)
 
 ---
 
