@@ -94,7 +94,7 @@ Run the following commands in your terminal (Command Prompt `cmd` or PowerShell 
 1. **Download the project from GitHub to your computer**:
 
 ```
-git clone [suspicious link removed]
+git clone https://github.com/KRashi10/retail-analysis-segmentation-rfm.git
 
 ```
 
